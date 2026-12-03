@@ -1,0 +1,320 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#173b32">
+  <meta name="description" content="永联实业共创赛道的 22 个真实案例，逐张对应活动海报，附实际做法和原始出处。">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="永联赛道 · 22 个真实案例">
+  <meta property="og:description" content="从物业报修到央厨追溯，逐张看懂海报上的 22 个业务场景。">
+  <title>永联赛道 · 22 个真实案例</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #152822;
+      --muted: #4b6058;
+      --paper: #f4f6f2;
+      --white: #fff;
+      --line: #dce5dd;
+      --green: #173b32;
+      --accent: #a83e27;
+      font-family: Inter, "PingFang SC", "Microsoft YaHei", "Noto Sans SC", system-ui, sans-serif;
+    }
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-padding-top: 7rem; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.7; }
+    a { color: inherit; }
+    button, input { font: inherit; }
+    [hidden] { display: none !important; }
+    :focus-visible { outline: 3px solid #be552e; outline-offset: 4px; }
+    .shell { width: min(71rem, calc(100% - 3rem)); margin-inline: auto; }
+    .top { background: #fff; border-bottom: 1px solid var(--line); }
+    .top .shell, .foot .shell { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+    .top .shell { min-height: 4rem; }
+    .brand { display: flex; align-items: center; gap: .65rem; font-size: .95rem; font-weight: 750; text-decoration: none; white-space: nowrap; }
+    .brand-mark { display: grid; grid-template-columns: repeat(2, .26rem); gap: .16rem; align-content: center; justify-content: center; width: 1.65rem; height: 1.65rem; background: var(--green); border-radius: .34rem; }
+    .brand-mark::before, .brand-mark::after { content: ""; width: .26rem; height: .68rem; border-radius: .08rem; background: #cfe7c9; transform: skewY(-27deg); }
+    .brand-mark::after { background: #eb8867; transform: skewY(27deg); }
+    .official { font-size: .875rem; color: var(--green); text-underline-offset: .22rem; white-space: nowrap; }
+    .hero { color: #f4f9f3; background: var(--green); }
+    .hero .shell { display: grid; grid-template-columns: 1.08fr 1fr; gap: clamp(2rem, 6vw, 6rem); align-items: center; min-height: 22rem; padding-block: clamp(2.75rem, 5.6vw, 5rem); }
+    .hero h1 { font-size: clamp(2.65rem, 5vw, 4.65rem); margin: 0; line-height: 1.09; letter-spacing: -.055em; font-weight: 850; }
+    .hero h1 span { display: block; color: #c3e4c4; margin-top: .15em; }
+    .hero p { color: #d8e7dd; margin: 1.3rem 0 0; font-size: 1rem; max-width: 30rem; }
+    .directory { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .65rem; }
+    .directory a { display: flex; align-items: center; justify-content: space-between; min-height: 4.75rem; gap: .4rem; padding: .7rem .85rem; border: 1px solid #66877a; border-radius: .65rem; text-decoration: none; color: #f4f9f3; background: #21473c; }
+    .directory a:hover { background: #2c5649; border-color: #b8d9be; }
+    .directory span { font-weight: 690; font-size: .95rem; }
+    .directory strong { font-size: 1.55rem; line-height: 1; color: #c3e4c4; }
+    .directory a:last-child strong { color: #fac09f; }
+    .toolbar { position: sticky; top: 0; z-index: 1; background: var(--paper); border-bottom: 1px solid var(--line); }
+    .toolbar .shell { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .85rem; }
+    .search { display: flex; gap: .6rem; align-items: center; width: min(100%, 29rem); position: relative; }
+    .lens { pointer-events: none; position: absolute; width: .72rem; height: .72rem; border: 1.6px solid var(--muted); border-radius: 100%; left: 1rem; top: .89rem; }
+    .lens::after { content: ""; position: absolute; width: .41rem; height: 1.6px; background: var(--muted); top: .65rem; left: .46rem; transform: rotate(45deg); }
+    .search input { width: 100%; min-width: 0; color: var(--ink); background: #fff; border: 1px solid #c5d4c9; border-radius: .56rem; padding: .56rem 3.3rem .56rem 2.43rem; }
+    .search input::placeholder { color: #5c6f65; }
+    .search input::-webkit-search-cancel-button { display: none; }
+    .search button { position: absolute; right: .25rem; top: .2rem; bottom: .2rem; padding: .22rem .55rem; color: var(--green); background: #eaf2e9; border: 0; border-radius: .35rem; cursor: pointer; font-size: .875rem; }
+    .result { color: var(--muted); white-space: nowrap; font-size: .875rem; font-variant-numeric: tabular-nums; }
+    main { padding-block: .5rem 4rem; }
+    .group { margin-top: 2.7rem; }
+    .section-heading { display: flex; align-items: center; flex-wrap: wrap; gap: .55rem .85rem; margin-bottom: .95rem; }
+    .section-heading h2 { margin: 0; font-size: clamp(1.55rem, 3vw, 2rem); line-height: 1.3; letter-spacing: -.025em; }
+    .section-heading span { font-size: .875rem; color: var(--muted); }
+    .group#all { border-top: 1px solid #c4d2c8; padding-top: 1.75rem; margin-top: 3.75rem; }
+    .group#all .section-heading h2 { color: #863521; }
+    .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: .88rem; }
+    article { min-width: 0; display: flex; flex-direction: column; padding: 1.15rem 1.3rem 1rem; background: #fff; border: 1px solid var(--line); border-radius: .7rem; box-shadow: 0 1px 2px #10291908; }
+    article:target { border-color: #2b6c54; box-shadow: 0 0 0 2px #2b6c54; }
+    article h3 { margin: 0; font-size: 1.18rem; line-height: 1.45; }
+    article h3 a { text-decoration: none; }
+    article h3 a:hover { text-decoration: underline; text-underline-offset: .2em; }
+    .subject { color: #315f4f; margin: .43rem 0 0; font-size: .9rem; font-weight: 695; }
+    .case { margin: .55rem 0 .85rem; font-size: 1rem; line-height: 1.78; }
+    .sources { margin: auto 0 0; padding-top: .65rem; border-top: 1px solid #e6ece6; display: flex; gap: .35rem .85rem; flex-wrap: wrap; font-size: .875rem; color: #225a47; }
+    .sources a { text-underline-offset: .2em; }
+    .sources a:hover, .official:hover { color: var(--accent); }
+    .empty { padding: 3rem 0; color: var(--muted); }
+    .foot { border-top: 1px solid var(--line); background: #fff; color: var(--muted); padding: 1.05rem 0; font-size: .875rem; }
+    .foot p { margin: 0; }
+    @media (max-width: 710px) {
+      .shell { width: calc(100% - 2rem); }
+      .hero .shell { grid-template-columns: 1fr; gap: 1.65rem; padding-block: 2.25rem 1.65rem; }
+      .hero p { margin-top: .95rem; }
+      .directory a { min-height: 3.6rem; }
+      .toolbar .shell { gap: .65rem; padding-block: .65rem; }
+      .search input { padding-left: 2.16rem; }
+      .lens { left: .75rem; }
+      .cards { grid-template-columns: 1fr; gap: .7rem; }
+      .group { margin-top: 2rem; }
+      article { padding-inline: 1.05rem; }
+      .foot .shell { align-items: baseline; }
+    }
+    @media print {
+      .top, .toolbar, .directory, .foot { display: none; }
+      .hero { color: #000; background: white; }
+      .hero .shell { display: block; min-height: 0; padding-block: .5rem; }
+      .hero h1 span, .hero p { color: #000; }
+      article { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body id="top">
+  <header class="top">
+    <div class="shell">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true"></span>永联共创 · 案例手册</a>
+      <a class="official" href="https://apply.orionsheep.com/yl/" target="_blank" rel="noopener noreferrer">活动官网</a>
+    </div>
+  </header>
+  <div class="hero">
+    <div class="shell">
+      <div>
+        <h1>永联赛道<span>真实案例</span></h1>
+        <p>从物业报修到央厨追溯，逐张看懂海报里的业务。每张卡都能点开出处。</p>
+      </div>
+      <nav class="directory" aria-label="按赛道跳转">
+        <a href="#property"><span>社区物业</span><strong>4</strong></a>
+        <a href="#kitchen"><span>永润智配 · 央厨</span><strong>3</strong></a>
+        <a href="#hotel"><span>酒店餐饮</span><strong>4</strong></a>
+        <a href="#all"><span>开放业务板块</span><strong>11</strong></a>
+      </nav>
+    </div>
+  </div>
+  <div class="toolbar" id="tools" hidden>
+    <div class="shell">
+      <div class="search" role="search">
+        <span class="lens" aria-hidden="true"></span>
+        <input type="search" id="query" aria-label="搜索案例" placeholder="搜索卡片、机构或关键词" autocomplete="off">
+        <button id="clear" type="button" hidden>清除</button>
+      </div>
+      <span class="result" id="result" role="status">22 个案例</span>
+    </div>
+  </div>
+  <main class="shell">
+    <p id="empty" class="empty" hidden>没有匹配的案例。试试「报修」「预约」或机构名称。</p>
+    <section class="group" id="property" aria-labelledby="property-title">
+      <header class="section-heading"><h2 id="property-title">社区物业</h2><span>重点共创方向</span></header>
+      <div class="cards">
+        <article id="attendance">
+          <h3><a href="#attendance">排班到岗核验</a></h3><p class="subject">永升服务</p>
+          <p class="case">永升服务发现，有保洁员在一个园区打完卡就去另一个小区干活。后来按项目和时段排班，系统每天设置三到四次打卡。主管能核对员工在该值班的时段，有没有到该去的项目。</p>
+          <p class="sources"><a href="https://www.guandian.cn/article/20240411/399556.html" target="_blank" rel="noopener noreferrer">永升服务负责人分享</a></p>
+        </article>
+        <article id="repair">
+          <h3><a href="#repair">工单流转闭环</a></h3><p class="subject">上海万科天空之城云之谷</p>
+          <p class="case">住户报修说水龙头出水忽大忽小。维修人员接单后查出水泵叶片损坏，联系供应商维修。物业要求完工后上传照片，由指挥中心确认，工单才算处理完。</p>
+          <p class="sources"><a href="https://www.shqp.gov.cn/shqp/qpyw/20230317/1099217.html" target="_blank" rel="noopener noreferrer">上海青浦区政府</a></p>
+        </article>
+        <article id="quality">
+          <h3><a href="#quality">服务质量看板</a></h3><p class="subject">新希望服务</p>
+          <p class="case">新希望服务把各项目分散的检查结果汇成质检工作台。总部能看到各个项目的服务检查情况，系统把违规记录推给对应责任人整改。</p>
+          <p class="sources"><a href="https://www.feishu.cn/customers/newhopeservice" target="_blank" rel="noopener noreferrer">新希望服务实施案例</a></p>
+        </article>
+        <article id="elder-care">
+          <h3><a href="#elder-care">社区养老关怀</a></h3><p class="subject">苏州姑苏区三元一村</p>
+          <p class="case">老人可以在「时光家园」小程序发求助，也能请家人、邻居或网格员代发。社区志愿者在上面接过陪诊、代取快递等单子，再到线下帮忙。</p>
+          <p class="sources"><a href="https://www.suzhou.gov.cn/szsrmzf/dstx/202508/d9e7ba6f908d46f381a3624443ccd6fb.shtml" target="_blank" rel="noopener noreferrer">苏州市政府</a></p>
+        </article>
+      </div>
+    </section>
+    <section class="group" id="kitchen" aria-labelledby="kitchen-title">
+      <header class="section-heading"><h2 id="kitchen-title">永润智配 · 央厨</h2><span>重点共创方向</span></header>
+      <div class="cards">
+        <article id="supply-chain">
+          <h3><a href="#supply-chain">食堂与 B 端食材供应链</a></h3><p class="subject">湖北华鼎团膳</p>
+          <p class="case">华鼎给企事业单位食堂供餐，把食材来源、加工地点等信息关联到二维码。猪肉可以往上查来自哪个农场、由哪个屠宰场处理。这里的 B 端就是食堂、企业这类机构客户。</p>
+          <p class="sources"><a href="https://www.whkfq.gov.cn/xwzx/yw/kfqyw/qnxw/202307/t20230714_2231353.html" target="_blank" rel="noopener noreferrer">武汉经开区</a></p>
+        </article>
+        <article id="batch-trace">
+          <h3><a href="#batch-trace">排产与批次追溯</a></h3><p class="subject">嘉里粮油营口工厂</p>
+          <p class="case">工厂用排产系统安排小批量订单，产线记录各批次的加工数据。排产回答「哪条线什么时候生产」，批次追溯回答「做完以后还能查回这一批的哪些记录」。</p>
+          <p class="sources"><a href="https://gxj.yingkou.gov.cn/005/005003/20231124/89594b1c-bfa7-4eee-b4fe-dbbfba90c508.html" target="_blank" rel="noopener noreferrer">营口市工信局</a></p>
+        </article>
+        <article id="shift-handover">
+          <h3><a href="#shift-handover">班组交接协同</a></h3><p class="subject">Apollo Foods 食品厂</p>
+          <p class="case">在一次 30 天试点里，工程人员当班时用语音、文字或照片记录设备问题，系统生成交班摘要。夜班新人遇到故障时，可以查到同事以前用过的处理方法。</p>
+          <p class="sources"><a href="https://rossops.com/docs/apollo.pdf" target="_blank" rel="noopener noreferrer">试点报告（英文 PDF）</a></p>
+        </article>
+      </div>
+    </section>
+    <section class="group" id="hotel" aria-labelledby="hotel-title">
+      <header class="section-heading"><h2 id="hotel-title">酒店餐饮</h2><span>重点共创方向</span></header>
+      <div class="cards">
+        <article id="room-status">
+          <h3><a href="#room-status">实时房态管理</a></h3><p class="subject">Wotels HUB</p>
+          <p class="case">客房员工清洁和检查完毕后，在手机上更新房间或床位状态。前台立刻能看到哪间房准备好了，有房时就能安排客人提前入住。</p>
+          <p class="sources"><a href="https://www.mews.com/en/customers/wotels-hub" target="_blank" rel="noopener noreferrer">Wotels HUB 实施案例（英文）</a></p>
+        </article>
+        <article id="banquets">
+          <h3><a href="#banquets">宴会会议排期</a></h3><p class="subject">丹麦 Comwell 酒店集团</p>
+          <p class="case">酒店团队用系统管理会议场地预订。客人打电话来，销售打开对应预订就能处理。订单改动后，销售和餐饮团队的电子活动执行单会同步刷新。</p>
+          <p class="sources"><a href="https://www.ivvy.com/customers/comwell-hotels" target="_blank" rel="noopener noreferrer">Comwell 实施案例（英文，含视频）</a></p>
+        </article>
+        <article id="kitchen-service">
+          <h3><a href="#kitchen-service">餐饮出品衔接</a></h3><p class="subject">上海外滩华尔道夫酒店百味园</p>
+          <p class="case">前台点单直接到厨房屏幕，催菜、取消、超时会高亮。厨师做完一道菜就在屏上划掉，楼面服务员的点菜设备随即显示这道菜已做好。</p>
+          <p class="sources"><a href="https://www.shijigroup.cn/insights/casestudy/wthedf20240710.html" target="_blank" rel="noopener noreferrer">石基现场案例</a></p>
+        </article>
+        <article id="guest-reviews">
+          <h3><a href="#guest-reviews">住客点评回复</a></h3><p class="subject">西班牙 Hotelatelier 酒店集团</p>
+          <p class="case">酒店集团集中处理住客评论和问卷反馈，员工还能跟进客人在住店期间提出的问题。实施方记录的评论和问卷平均响应时间为 1.8 天。</p>
+          <p class="sources"><a href="https://www.shijigroup.com/customers/driving-results-how-reputation-management-transformed-customer-experience-and-revenue" target="_blank" rel="noopener noreferrer">Hotelatelier 实施案例（英文）</a></p>
+        </article>
+      </div>
+    </section>
+    <section class="group" id="all" aria-labelledby="all-title">
+      <header class="section-heading"><h2 id="all-title">全部开放业务板块</h2><span>海报下半区</span></header>
+      <div class="cards">
+        <article id="food-production">
+          <h3><a href="#food-production">食品加工与生产</a></h3><p class="subject">张家港永润央厨</p>
+          <p class="case">永润央厨已投运叶菜、根茎菜、漂烫、油炸、米饭、冷热链包装等生产线。一批供餐用的热食，可以在车间按工序接力，从食材加工做到成品包装。</p>
+          <p class="sources"><a href="https://www.zjg.gov.cn/zjgszwz/nyxm/202510/5ef08c105f6842e7b5ef21c5be8cfa42.shtml" target="_blank" rel="noopener noreferrer">张家港市农业农村局</a></p>
+        </article>
+        <article id="tourism">
+          <h3><a href="#tourism">景区文旅</a></h3><p class="subject">山西皇城相府景区</p>
+          <p class="case">景区接待以古建、家风文化为主题的研学团队。游客从小程序等渠道实名购票后，在入口设备验票入园，景区汇总各入口的核验数据来了解客流。</p>
+          <p class="sources"><a href="https://www.chinanews.com.cn/hr/2026/06-25/10647207.shtml" target="_blank" rel="noopener noreferrer">研学运营采访</a><a href="https://www.12301.cc/newsInfo_784.html" target="_blank" rel="noopener noreferrer">票务实施案例</a></p>
+        </article>
+        <article id="retail">
+          <h3><a href="#retail">新零售</a></h3><p class="subject">南中国 7-Eleven</p>
+          <p class="case">便利店用季节饮品券鼓励会员再次消费。顾客线上下单，系统提醒门店备货，顾客到店自提。加盟店的利润结算也由系统自动算账。</p>
+          <p class="sources"><a href="https://www.dmall.com/news/21961" target="_blank" rel="noopener noreferrer">7-Eleven 实施案例</a></p>
+        </article>
+        <article id="private-services">
+          <h3><a href="#private-services">私享服务</a></h3><p class="subject">督泰堂连锁中医馆</p>
+          <p class="case">顾客用小程序预约，门店把服务需求等信息记入客户档案。顾客离店后，系统发送满意度问卷，并按设置发复诊提醒，门店可以查看回访完成情况。</p>
+          <p class="sources"><a href="https://www.youzan.com/cms/article/75199.html" target="_blank" rel="noopener noreferrer">督泰堂实施案例</a></p>
+        </article>
+        <article id="culture-and-sports">
+          <h3><a href="#culture-and-sports">文体中心</a></h3><p class="subject">江苏泰兴市体育中心</p>
+          <p class="case">市民可以在「智慧场馆」查看开放时段、订场或改期，也能为体育培训报名缴费、预约课程，中心可在到场时核验预约。</p>
+          <p class="sources"><a href="http://www.taixing.gov.cn/zwgk/xxgk/zdly/ggwhfw/art/2023/art_200ba3506a6246918e451a385cc01b24.html" target="_blank" rel="noopener noreferrer">泰兴市政府操作说明</a></p>
+        </article>
+        <article id="hotel-operations">
+          <h3><a href="#hotel-operations">酒店餐饮</a></h3><p class="subject">Sunborn London 酒店</p>
+          <p class="case">客人可以在线办理入住。客房组实时收到房态变化，客人用手机下的餐饮订单直接进后厨。前台、客房和餐饮团队各接到自己要处理的信息。</p>
+          <p class="sources"><a href="https://www.shijigroup.com/customers/more-time-for-guests-the-impact-of-seamless-tech-at-sunborn-london" target="_blank" rel="noopener noreferrer">Sunborn London 实施案例（英文）</a></p>
+        </article>
+        <article id="commercial-operations">
+          <h3><a href="#commercial-operations">商业项目运营</a></h3><p class="subject">成都九龙仓 IFS · 吉隆坡 MyTOWN</p>
+          <p class="case">成都 IFS 用室内地图对比各铺位客流和销售，把活动礼品兑换数据给企划部看。MyTOWN 的商户和员工则在线提报维修需求，由工程团队排检修、跟工单。</p>
+          <p class="sources"><a href="https://www.guandata.com/Casedetail/ifs" target="_blank" rel="noopener noreferrer">成都 IFS 实施案例</a><a href="https://www.yardi.com/apac/client-story/how-ikano-retail-streamlined-facilities-management-at-mytown-shopping-centre-with-yardi" target="_blank" rel="noopener noreferrer">MyTOWN 实施案例（英文）</a></p>
+        </article>
+        <article id="sports-operations">
+          <h3><a href="#sports-operations">体育运营</a></h3><p class="subject">温州「百姓运动码」</p>
+          <p class="case">市民可以订场、扫码进场和报名赛事。比赛结束后，选手能查自己的成绩、领取电子完赛证书。场馆预约、赛事报名和个人参赛记录都在同一个入口。</p>
+          <p class="sources"><a href="https://www.sport.gov.cn/n20001280/n20001265/n20067664/c25801538/content.html" target="_blank" rel="noopener noreferrer">国家体育总局</a></p>
+        </article>
+        <article id="community-services">
+          <h3><a href="#community-services">社区服务</a></h3><p class="subject">张家港永联村健康小屋</p>
+          <p class="case">村民在健康小屋用一体机自助测血压、血氧。首次使用建立电子档案，后续测量和历史数据对比，生成个人报告并存档。</p>
+          <p class="sources"><a href="https://news.2500sz.com/doc/2024/03/08/1068914.shtml" target="_blank" rel="noopener noreferrer">永联村现场报道</a></p>
+        </article>
+        <article id="marketing">
+          <h3><a href="#marketing">职能 · 营销招商</a></h3><p class="subject">五菱汽车 · 上海外联发商务咨询</p>
+          <p class="case">五菱总部给经销商分发短视频和直播任务，跟踪发布进度及各账号的销售线索。上海外联发把潜在客户、拜访记录、招商方案和签约进度挂在同一项目下，方便回看活动记录和客户反馈。</p>
+          <p class="sources"><a href="https://www.feishu.cn/practice_template/43202" target="_blank" rel="noopener noreferrer">五菱营销案例</a><a href="https://project.feishu.cn/home/customer/udc" target="_blank" rel="noopener noreferrer">外联发招商案例</a></p>
+        </article>
+        <article id="finance-and-admin">
+          <h3><a href="#finance-and-admin">职能 · 财务企管</a></h3><p class="subject">用友集团 · 海底捞 · 小鹏汽车</p>
+          <p class="case">用友上线总账月结和资金自动对账，完成首轮月结及合并报表。海底捞员工用「大明白」查制度和操作规范。小鹏把会议结论生成待办推给相关同事，再检查事项有没有明确完成时点。</p>
+          <p class="sources"><a href="https://www.yonyou.com/news/4789" target="_blank" rel="noopener noreferrer">用友月结</a><a href="https://www.feishu.cn/customers/haidilao_ai_case" target="_blank" rel="noopener noreferrer">海底捞制度问答</a><a href="https://www.feishu.cn/customers/xiaopeng_ai_case" target="_blank" rel="noopener noreferrer">小鹏会议追踪</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="foot">
+    <div class="shell"><p>业务方向来自活动海报，正式赛题以主办方发布为准。</p><a class="official" href="#top">返回顶部</a></div>
+  </footer>
+  <script>
+    const groups = Array.from(document.querySelectorAll('.group'), element => ({
+      element,
+      cards: Array.from(element.querySelectorAll('article'), card => ({
+        element: card,
+        text: `${element.querySelector('h2').textContent} ${card.textContent}`.toLowerCase()
+      }))
+    }));
+    const query = document.querySelector('#query');
+    const result = document.querySelector('#result');
+    const clear = document.querySelector('#clear');
+    const empty = document.querySelector('#empty');
+
+    function filterCases() {
+      const terms = query.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      let count = 0;
+
+      for (const group of groups) {
+        let groupCount = 0;
+        for (const card of group.cards) {
+          const matches = terms.every(term => card.text.includes(term));
+          card.element.hidden = !matches;
+          groupCount += Number(matches);
+        }
+        group.element.hidden = groupCount === 0;
+        count += groupCount;
+      }
+
+      clear.hidden = query.value.length === 0;
+      empty.hidden = count !== 0;
+      result.textContent = `${count} 个案例`;
+    }
+
+    query.addEventListener('input', filterCases);
+    clear.addEventListener('click', () => {
+      query.value = '';
+      filterCases();
+      query.focus();
+    });
+    document.querySelector('.directory').addEventListener('click', event => {
+      if (event.target.closest('a') && query.value) {
+        query.value = '';
+        filterCases();
+      }
+    });
+    filterCases();
+    document.querySelector('#tools').hidden = false;
+  </script>
+</body>
+</html>
